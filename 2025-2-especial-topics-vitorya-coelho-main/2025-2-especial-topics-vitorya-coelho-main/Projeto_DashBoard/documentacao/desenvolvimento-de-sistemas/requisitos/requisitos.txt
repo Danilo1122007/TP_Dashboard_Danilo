@@ -1,0 +1,21 @@
+Requisitos Funcionais
+[RF001] – O usuário deve poder visualizar a tela inicial informativa do site.
+[RF002] – O usuário deve poder visualizar os dashboards informativos (Mabel e PTQA).
+[RF003] – O usuário deve poder aplicar filtros de data e hora para visualizar os relatórios. (talvez mudar só pra data)
+[RF004] – O sistema deverá armazenar automaticamente as leituras coletadas dos dispositivos arduinos Mabel e PTQA.
+[RF005] – Formas Gráficas de Apresentação do Dashboard Mabel O sistema deverá disponibilizar as seguintes formas gráficas para apresentação do Dashboard: Forma: Column charts basic, Column charts dashed, Linha, Barras, Área, Dispersão, Ações, Superfície, Rosca, Bolhas e Roda.
+[RF006] – Formas Gráficas de Apresentação do Dashboard PTQA O sistema deverá disponibilizar as seguintes formas gráficas para apresentação do Dashboard: Forma: Column charts basic, Column charts dashed, Linha, Barras, Área, Dispersão, Ações, Superfície, Rosca, Bolhas e Roda.
+[RF007] – O sistema deverá exibir no Dashboard Mabel os seguintes dados: data, hora, umidade interna, umidade externa, temperatura interna, temperatura externa e temperatura do ninho.
+[RF008] – O sistema deverá exibir no Dashboard PTQA os seguintes dados: data, hora, pressão, temperatura, concentração de CO², gases voláteis, umidade do ar e índice de qualidade do ar.
+[RF009] – O sistema deverá registrar no banco de dados todas as leituras vinculadas ao identificador do dispositivo (idmacmabel e idmacptqa), garantindo integridade relacional.
+[RF010] – O sistema deverá permitir a exportação dos relatórios em formato CSV e PDF.
+[RF011] – O sistema deverá informar através de um sistema com cores e títulos como está a situação geral da colmeia durante o mesmo período de tempo dos gráficos.
+
+Requisitos Não Funcionais
+[RNF001] – O sistema deve seguir a Apache Licence V2.0.
+[RNF002] – O sistema deverá ser desenvolvido em HTML, PHP, CSS, Javascript e SQL.
+[RNF003] – O ambiente de programação será a Visual Studio Code, GitHub Desktop e Laragon.                                                                                                                                                                                                         
+[RNF004] – O desenvolvimento seguirá metodologias ágeis.
+[RNF005] – O sistema deverá ser responsivo, funcionando em desktop e dispositivos móveis.
+[RNF006] – O sistema deverá armazenar os dados em banco de dados relacional conforme as tabelas definidas (LEITURAMABEL, LEITURAPTQA, MACMABEL, MACPTQA).
+[RNF007] – O sistema deverá possuir tempo de resposta máximo de 5 segundos para consultas e geração de relatórios.

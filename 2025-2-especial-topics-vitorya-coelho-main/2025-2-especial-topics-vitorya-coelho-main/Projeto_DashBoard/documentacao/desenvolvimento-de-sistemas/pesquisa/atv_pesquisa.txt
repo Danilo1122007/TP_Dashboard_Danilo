@@ -1,0 +1,32 @@
+Atividades de Pesquisa
+
+1. Dashboard
+O Dashboard é um painel personalizado para exibição de informações, facilitando a coleta de conteúdos de várias fontes diferentes e o tratamento adequado dos dados.
+Pode ser produzido no Power BI, ferramenta da Microsoft que permite a união de dados e informações, utilizando botões e funções específicas.
+É comumente utilizado para monitorar informações de validade curta, como a quantidade de vendas de uma loja ou os índices de desperdício de comida em um restaurante.
+
+Referências:
+- Dashboard: O Que É, Para Que Serve e Como Fazer? [GUIA]
+    https://www.locaweb.com.br/blog/temas/marketing-e-seo/dashboard
+
+2. Desenvolvimento de Sistemas
+
+O desenvolvimento de sistemas é o processo de criação de softwares para atender às necessidades das empresas.
+Os desenvolvedores atuam na criação, design, codificação e implantação do sistema, garantindo sua operação contínua.
+Geralmente, o desenvolvimento segue um processo padrão, composto pelas seguintes etapas:
+- Análise de Requisitos
+- Design
+- Codificação
+- Testes
+- Implementação
+
+3. Back-end com PHP/MySQL
+
+PHP e MySQL são amplamente utilizados no desenvolvimento de aplicações web dinâmicas.
+O PHP trabalha junto com o HTML, permitindo que o usuário envie, delete, pesquise e valide informações via web.
+O MySQL organiza e armazena essas informações de forma confiável.
+O funcionamento ocorre quando o usuário faz uma requisição pelo sistema: o PHP processa a requisição, acessa o banco de dados MySQL, realiza a ação desejada e retorna os resultados ao usuário.
+
+Referências:
+- https://www.youtube.com/watch?v=BUCiSSyIGGU&ab_channel=TraversyMedia
+- https://pt.stackoverflow.com/questions/122414/porque-php-e-mysql
